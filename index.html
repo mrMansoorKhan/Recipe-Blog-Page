@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Pasta Carbonara Recipe</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1>Classic Pasta Carbonara</h1>
+            <p>A traditional Italian dish that's creamy, savory, and incredibly satisfying</p>
+            <div class="recipe-meta">
+                <div class="meta-item">
+                    <i class="fas fa-clock"></i>
+                    <span>25 min prep time</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-user-friends"></i>
+                    <span>4 servings</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-signal"></i>
+                    <span>Easy</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="hero">
+            <div class="hero-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBb737RJalCeFzAqMB1MgFsuOqtRuVZ5mSew&s" alt="Creamy Pasta Carbonara">
+            </div>
+            <div class="intro">
+                <h2>About This Recipe</h2>
+                <p>Authentic pasta carbonara is a Roman dish made with just a few simple ingredients: pasta, eggs, Pecorino Romano cheese, pancetta, and black pepper. The silky sauce is created by emulsifying the cheese and eggs with pasta water.</p>
+                <p>This recipe stays true to the traditional method while offering helpful tips for perfect results every time. No cream needed!</p>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-print" onclick="printRecipe()">
+                <i class="fas fa-print"></i> Print Recipe
+            </button>
+            <button class="btn btn-save" onclick="saveRecipe()">
+                <i class="fas fa-bookmark"></i> Save Recipe
+            </button>
+        </div>
+
+        <div class="content">
+            <div class="card">
+                <h2>Ingredients</h2>
+                <ul class="ingredients-list">
+                    <li>
+                        <input type="checkbox" id="ing1">
+                        <label for="ing1">400g spaghetti or rigatoni</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="ing2">
+                        <label for="ing2">200g guanciale or pancetta, diced</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="ing3">
+                        <label for="ing3">4 large eggs</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="ing4">
+                        <label for="ing4">100g Pecorino Romano, grated</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="ing5">
+                        <label for="ing5">50g Parmigiano Reggiano, grated</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="ing6">
+                        <label for="ing6">Freshly ground black pepper</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="ing7">
+                        <label for="ing7">Salt for pasta water</label>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Instructions</h2>
+                <ol class="instructions-list">
+                    <li>Bring a large pot of salted water to boil for the pasta.</li>
+                    <li>While waiting for water to boil, heat a large skillet over medium heat. Add the diced pancetta and cook until crispy, about 8-10 minutes. Remove from heat and set aside.</li>
+                    <li>In a bowl, whisk together the eggs, Pecorino, Parmigiano, and a generous amount of black pepper.</li>
+                    <li>Cook pasta according to package instructions until al dente. Reserve 1 cup of pasta water before draining.</li>
+                    <li>Working quickly, add hot drained pasta to the pancetta, then pour the egg mixture over top, tossing constantly.</li>
+                    <li>Add splashes of reserved pasta water as needed to create a creamy sauce that coats the pasta.</li>
+                    <li>Serve immediately with extra grated cheese and black pepper on top.</li>
+                </ol>
+            </div>
+
+            <div class="card">
+                <h2>Nutrition Information</h2>
+                <div class="nutrition">
+                    <div class="nutrition-item">
+                        <div class="nutrition-value">650</div>
+                        <div class="nutrition-label">Calories</div>
+                    </div>
+                    <div class="nutrition-item">
+                        <div class="nutrition-value">32g</div>
+                        <div class="nutrition-label">Protein</div>
+                    </div>
+                    <div class="nutrition-item">
+                        <div class="nutrition-value">25g</div>
+                        <div class="nutrition-label">Fat</div>
+                    </div>
+                    <div class="nutrition-item">
+                        <div class="nutrition-value">75g</div>
+                        <div class="nutrition-label">Carbs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 Delicious Recipes | Created with <i class="fas fa-heart" style="color: #da1b60;"></i></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
